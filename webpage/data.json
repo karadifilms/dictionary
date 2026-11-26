@@ -1197,5 +1197,130 @@
         "tags": [
             "conjunction"
         ]
+    },
+    {
+        "kannada": "ನುಂಗುವುದು",
+        "tulu": [
+            "ನಿಂಗುಣ"
+        ],
+        "english": "To Swallow",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಅಂತೆ",
+        "tulu": [
+            "ಕೆರ್"
+        ],
+        "english": "It Seems (They will come \"it seems\")",
+        "date_added": "2026-11-26",
+        "tags": [
+            "conjunction"
+        ]
+    },
+    {
+        "kannada": "ತಡೆಯಿರಿ",
+        "tulu": [
+            "ಎಂತ್ಲೆ"
+        ],
+        "english": "Wait (Respectful)",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಹಂಡೆ",
+        "tulu": [
+            "ಗುಡಾಣ",
+            "ಗುಳಿಕೆ"
+        ],
+        "english": "Traditional Vessel For Boiling Water In Bathroom",
+        "date_added": "2026-11-26",
+        "tags": [
+            "noun"
+        ]
+    },
+    {
+        "kannada": "ತೊಗೊಂಡ",
+        "tulu": [
+            "ಗೆತೊಂಡೆ"
+        ],
+        "english": "He Took",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮೊದಲು",
+        "tulu": [
+            "ದುಂಬು"
+        ],
+        "english": "Before / Front",
+        "date_added": "2026-11-26",
+        "tags": [
+            "noun"
+        ]
+    },
+    {
+        "kannada": "ಗುಡಿಸುವುದು",
+        "tulu": [
+            "ಅಡಿಪುಣ"
+        ],
+        "english": "To Sweep",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb",
+            "house"
+        ]
+    },
+    {
+        "kannada": "ಪೊರಕೆ",
+        "tulu": [
+            "ಮಾಯಿಪು"
+        ],
+        "english": "Broomstick",
+        "date_added": "2026-11-26",
+        "tags": [
+            "noun",
+            "house"
+        ]
+    },
+    {
+        "kannada": "ಒರಸುವುದು",
+        "tulu": [
+            "ಒರೆಸುಣ"
+        ],
+        "english": "To Wipe",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ತೆಗೆಯುವುದು",
+        "tulu": [
+            "ಗೆಪ್ಪುಣ"
+        ],
+        "english": "To Remove",
+        "date_added": "2026-11-26",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕಸದ ಮೊರ",
+        "tulu": [
+            "ಕಜವು ಕೋರುಣ"
+        ],
+        "english": "Dustpan",
+        "date_added": "2026-11-26",
+        "tags": [
+            "noun",
+            "house"
+        ]
     }
 ]
