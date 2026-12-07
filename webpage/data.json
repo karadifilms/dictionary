@@ -35,7 +35,7 @@
     {
         "kannada": "ಮಾಡಿದ್ದು",
         "tulu": [
-            "ಮನ್ನ",
+            "ಮಾನ್ನ",
             "ಅಂತ್‌ನ"
         ],
         "english": "To have done",
@@ -1321,6 +1321,85 @@
         "tags": [
             "noun",
             "house"
+        ]
+    },
+    {
+        "kannada": "ಹೊಲಿಯುವುದು",
+        "tulu": [
+            "ಪೊಲಿಪುಣ",
+            "ಪೊಲ್ಲುಣ"
+        ],
+        "english": "To Stich",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮುರಿಯುವುದು",
+        "tulu": [
+            "ಪೊಳಿಪುಣ"
+        ],
+        "english": "To Break",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಹರಿಯುವುದು",
+        "tulu": [
+            "ಪರಿಪುಣ"
+        ],
+        "english": "To Tear",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮಾಡಿಸುತ್ತಿದೆನೆ",
+        "tulu": [
+            "ಅಂಪೊವೊಂತುಳ್ಳೆ"
+        ],
+        "english": "Making Do (I am \"making\" him do it)",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಹಾಕ್ತ್ಯ",
+        "tulu": [
+            "ಪಾಡುವ"
+        ],
+        "english": "Will Put (You'll \"put\" on these clothes, right?)",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ತುಂಬಿಸೊಣ",
+        "tulu": [
+            "ಜಿಂಜೊಕ"
+        ],
+        "english": "Let's Fill",
+        "date_added": "2026-12-07",
+        "tags": [
+            "verb",
+            "doubt"
+        ]
+    },
+    {
+        "kannada": "ಪಳಬ್ಬೆರ್",
+        "tulu": [
+            "ಹಳೇಯವರು"
+        ],
+        "english": "Old People",
+        "date_added": "2026-12-07",
+        "tags": [
+            "noun"
         ]
     }
 ]
