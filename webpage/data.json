@@ -1373,7 +1373,7 @@
         "tulu": [
             "ಪಾಡುವ"
         ],
-        "english": "Will Put (You'll \"put\" on these clothes, right?)",
+        "english": "Will Put (\"You'll put\" on these clothes, right?)",
         "date_added": "2026-12-07",
         "tags": [
             "verb"
@@ -1400,6 +1400,121 @@
         "date_added": "2026-12-07",
         "tags": [
             "noun"
+        ]
+    },
+    {
+        "kannada": "ನನ್ನ ಹತ್ರ",
+        "tulu": [
+            "ಎನ್ನಡ"
+        ],
+        "english": "To Me (He didn't tell it \"to me\")",
+        "date_added": "2026-12-07",
+        "tags": [
+            "prepositional"
+        ]
+    },
+    {
+        "kannada": "ಕಳೆದುಹೋದ",
+        "tulu": [
+            "ಕಳಿನ"
+        ],
+        "english": "Foregone, Bygone",
+        "date_added": "2026-12-08",
+        "tags": [
+            "adjective"
+        ]
+    },
+    {
+        "kannada": "ಆದೆ",
+        "tulu": [
+            "ಆತ"
+        ],
+        "english": "You Became",
+        "date_added": "2026-12-08",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಬೆಕಾದಷ್ಟು",
+        "tulu": [
+            "ಬೊಡಾನಾತ್"
+        ],
+        "english": "Enough, Plenty (I have \"plenty\" of fish)",
+        "date_added": "2026-12-08",
+        "tags": [
+            "adjective"
+        ]
+    },
+    {
+        "kannada": "ಎಣಿಸಿದೆ",
+        "tulu": [
+            "ಎಣ್ಣಿಯೆ"
+        ],
+        "english": "I Thought",
+        "date_added": "2026-12-08",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಎದುರು",
+        "tulu": [
+            "ಎದುರು"
+        ],
+        "english": "In Front Of",
+        "date_added": "2026-12-08",
+        "tags": [
+            "preposition"
+        ]
+    },
+    {
+        "kannada": "ಊಟಕ್ಕೆ",
+        "tulu": [
+            "ಅಷನಂಕ್",
+            "ಅಷನಗ್"
+        ],
+        "english": "For Lunch/Dinner",
+        "date_added": "2026-12-08",
+        "tags": [
+            "food",
+            "doubt",
+            "spell"
+        ]
+    },
+    {
+        "kannada": "ಕೂತೆ",
+        "tulu": [
+            "ಕುಳ್ಳ್‌ದೆ"
+        ],
+        "english": "I Sat",
+        "date_added": "2026-12-08",
+        "tags": [
+            "verb",
+            "doubt"
+        ]
+    },
+    {
+        "kannada": "ಬೇಕಂತ್ಲೆ",
+        "tulu": [
+            "ಬೊಡಾತೆ"
+        ],
+        "english": "Intentionally",
+        "date_added": "2026-12-08",
+        "tags": [
+            "adverb"
+        ]
+    },
+    {
+        "kannada": "ಬೈದರೆ",
+        "tulu": [
+            "ನೆರ್ರಂಡ"
+        ],
+        "english": "If Scolded",
+        "date_added": "2026-12-08",
+        "tags": [
+            "verb",
+            "doubt"
         ]
     }
 ]
