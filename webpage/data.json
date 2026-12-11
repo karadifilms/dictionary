@@ -1516,5 +1516,148 @@
             "verb",
             "doubt"
         ]
+    },
+    {
+        "kannada": "ಸದ್ದ್ಯಕ್ಕೆ",
+        "tulu": [
+            "ಸದ್‌ಯೆಗ್"
+        ],
+        "english": "For Now",
+        "date_added": "2026-12-11",
+        "tags": [
+            "time"
+        ]
+    },
+    {
+        "kannada": "ತಟ್ಟಿಕೊಳ್ಳುವುದು",
+        "tulu": [
+            "ತಟ್ಟೊಂಣ"
+        ],
+        "english": "Patting (Yourself)",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮಾಡಿದಳು",
+        "tulu": [
+            "ಅಂತ್‌ತಳ್"
+        ],
+        "english": "She Did",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಸಿಗದೆ",
+        "tulu": [
+            "ಸಿಕ್ಕಂತೆ"
+        ],
+        "english": "Without Being Found",
+        "date_added": "2026-12-11",
+        "tags": [
+            "adverb"
+        ]
+    },
+    {
+        "kannada": "ಒಬ್ಬನ",
+        "tulu": [
+            "ಒರಿಯನ"
+        ],
+        "english": "Of One Man",
+        "date_added": "2026-12-11",
+        "tags": [
+            "pronoun"
+        ]
+    },
+    {
+        "kannada": "ನಿಲ್ಲಿಲ್ಲ",
+        "tulu": [
+            "ಎಂತುದ್ರಿ"
+        ],
+        "english": "Did Not Stop",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮಾತಾಡ್ಲಿಕ್ಕೆ",
+        "tulu": [
+            "ಪತೆರ್ಯನೆ"
+        ],
+        "english": "Even To Talk",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಮತಾಡಿದ",
+        "tulu": [
+            "ಪಾತೆರಿ"
+        ],
+        "english": "That Which Was Spoken About",
+        "date_added": "2026-12-11",
+        "tags": [
+            "adjective"
+        ]
+    },
+    {
+        "kannada": "ಮತಾಡಿ",
+        "tulu": [
+            "ಪಾತೆರ್ತ್"
+        ],
+        "english": "Having Spoken",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಆರಲಿ",
+        "tulu": [
+            "ಆಜಡ್"
+        ],
+        "english": "Let It Dry",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಸ್ನಾನ ಮಾಡದೆ",
+        "tulu": [
+            "ಮೀಯಂತೆ"
+        ],
+        "english": "Having Not Taken A Bath",
+        "date_added": "2026-12-11",
+        "tags": [
+            "adverb"
+        ]
+    },
+    {
+        "kannada": "ಮಾಡಿಕೊಳ್ಳಬೇಕು",
+        "tulu": [
+            "ಅಂತೊಣೊಡು"
+        ],
+        "english": "Must Do (For Myself)",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಎಣಿಸ್ತಿದ್ದೆ",
+        "tulu": [
+            "ಎಣ್ಣೋಂತಿತ್ತೆ"
+        ],
+        "english": "I Was Thinking/Counting",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
     }
 ]
