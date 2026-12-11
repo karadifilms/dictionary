@@ -1654,7 +1654,117 @@
         "tulu": [
             "ಎಣ್ಣೋಂತಿತ್ತೆ"
         ],
-        "english": "I Was Thinking/Counting",
+        "english": "I Was Considering/Counting",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಅವರು ಕೊಡಬಹುದು",
+        "tulu": [
+            "ಕೊಳ್‌ವೆರ್"
+        ],
+        "english": "They Might Give",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಅವರು ಕೊಡಬಹುದ?",
+        "tulu": [
+            "ಕೊಳ್‌ವೆರ"
+        ],
+        "english": "Would They Give",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೊಡುತ್ತರೆ",
+        "tulu": [
+            "ಕೊಳ್‌ಪೆರ್"
+        ],
+        "english": "They Will Give",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಇದ್ದಾಗ",
+        "tulu": [
+            "ಇಪ್ಪುಣಗ"
+        ],
+        "english": "While Being",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಒಮ್ಮೆ",
+        "tulu": [
+            "ಒರ"
+        ],
+        "english": "Once",
+        "date_added": "2026-12-11",
+        "tags": [
+            "number"
+        ]
+    },
+    {
+        "kannada": "ಯವಗಾದ್ರು",
+        "tulu": [
+            "ಎಪಾಂಡಲ"
+        ],
+        "english": "Sometime/Anytime",
+        "date_added": "2026-12-11",
+        "tags": [
+            "time"
+        ]
+    },
+    {
+        "kannada": "ಹೆದರಬೇಡ",
+        "tulu": [
+            "ಪೋಡಿಪೊತ್ರಿ"
+        ],
+        "english": "Don't Be Scared",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಇಟ್ಟಿರುತ್ತೀನಿ",
+        "tulu": [
+            "ಇಜಿತಿಪ್ವೆ"
+        ],
+        "english": "I Will Have Kept",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಇಟ್ಟಿರುತ್ತೇವೆ",
+        "tulu": [
+            "ಇಜಿತಿಪ್ವ"
+        ],
+        "english": "We Will Have Kept",
+        "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಹೊಲಿಸುವ",
+        "tulu": [
+            "ಪೊಲ್ಲೊಕ"
+        ],
+        "english": "Let's Get (It) Stitched",
         "date_added": "2026-12-11",
         "tags": [
             "verb"
