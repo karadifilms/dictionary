@@ -1520,7 +1520,7 @@
     {
         "kannada": "ಸದ್ದ್ಯಕ್ಕೆ",
         "tulu": [
-            "ಸದ್‌ಯೆಗ್"
+            "ಸದ್‌ಯಗ್"
         ],
         "english": "For Now",
         "date_added": "2026-12-11",
@@ -1777,6 +1777,94 @@
         ],
         "english": "Must Feed",
         "date_added": "2026-12-11",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೂತ್ಕೊಂಡ್ವಿ",
+        "tulu": [
+            "ಕುಳ್ಳ್‌ತೊ"
+        ],
+        "english": "We Sat",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೂತಿದ್ವಿ",
+        "tulu": [
+            "ಕುಳ್ಳ್‌ತಿತ್ತೊ"
+        ],
+        "english": "We Had Sat",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೂತ್ಕೊಂಡಿದ್ವಿ",
+        "tulu": [
+            "ಕುಳೊಂತಿತ್ತೊ"
+        ],
+        "english": "We Were Sitting",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ತಿಂದುಕೊಳ್ಳಬೇಕು",
+        "tulu": [
+            "ತಿನ್‌ದೊಣೊಡು"
+        ],
+        "english": "Must Eat (Oneself)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೂತೆ",
+        "tulu": [
+            "ಕುಳ್ಳ್ಯೆ"
+        ],
+        "english": "I Sat (Simple Past)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕೂತಿದಿನಿ",
+        "tulu": [
+            "ಕುಳ್ದ್"
+        ],
+        "english": "I Have Sat (Present Stative)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಹೊಗಬೇಡಿ",
+        "tulu": [
+            "ಪೊವಡೆ"
+        ],
+        "english": "You Don't Go (Respectful)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ]
+    },
+    {
+        "kannada": "ಕದ್ದು",
+        "tulu": [
+            "ಕಂಡ್‌ತ್"
+        ],
+        "english": "Having Stolen",
+        "date_added": "2026-12-16",
         "tags": [
             "verb"
         ]
