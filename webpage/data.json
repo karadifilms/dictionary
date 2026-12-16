@@ -1532,10 +1532,11 @@
         "tulu": [
             "ಎನಡ"
         ],
-        "english": "To Me (He didn't tell it \"to me\")",
+        "english": "With Me (He didn't tell it \"to me\")",
         "date_added": "2026-12-07",
         "tags": [
-            "prepositional"
+            "prepositional",
+            "doubt_spell"
         ],
         "example": ""
     },
@@ -2049,5 +2050,43 @@
             "adverb"
         ],
         "example": ""
+    },
+    {
+        "kannada": "ನೋಡುತಿನಿ",
+        "tulu": [
+            "ಸೂಪೆ"
+        ],
+        "english": "I Will See",
+        "date_added": "2026-12-16",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಅದನ್ನು",
+        "tulu": [
+            "ಐನ್"
+        ],
+        "english": "That (Accusative)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "noun",
+            "doubt"
+        ],
+        "example": "ಐನ್ ಇಂಕ್‌ಳೆ ಇಜಿಯೊಣ್ಳೆ"
+    },
+    {
+        "kannada": "ಅದು",
+        "tulu": [
+            "ಅವು"
+        ],
+        "english": "That (Subject)",
+        "date_added": "2026-12-16",
+        "tags": [
+            "noun",
+            "doubt_spell"
+        ],
+        "example": "ಅವು ಎನ್ನಡ ಉಂಡು"
     }
 ]
