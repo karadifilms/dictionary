@@ -590,7 +590,7 @@
         "tulu": [
             "ಪಾಡ್ಯರೆ"
         ],
-        "english": "To put",
+        "english": "For Putting",
         "date_added": "2026-10-03",
         "tags": [
             "verb"
@@ -2298,5 +2298,102 @@
             "doubt"
         ],
         "example": "ಇನಿ ಮುಟ ಬತ್ತ್‌ತ್ರಿ"
+    },
+    {
+        "kannada": "ಕೊಡೋಣ",
+        "tulu": [
+            "ಕೊಳ್‌ಕ"
+        ],
+        "english": "Let's Give",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಚಪ್ಪಲಿ",
+        "tulu": [
+            "ಜೋಡು"
+        ],
+        "english": "Sandals",
+        "date_added": "2026-12-18",
+        "tags": [
+            "noun"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ತುಂಬಿಸುವುದಕ್ಕೆ",
+        "tulu": [
+            "ಜಿಂಜೋಯೆರೆ",
+            "ಜಿಂಜೆರೆ"
+        ],
+        "english": "For Filling",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": "ಜಿಂಜೆರೆ ನೀರ್ ಬೋಡು"
+    },
+    {
+        "kannada": "ಬೇಕಾಗಲ್ಲ",
+        "tulu": [
+            "ಬೋಡಾಪುರಿ"
+        ],
+        "english": "Won't Be Needed",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಗದ್ದೆ",
+        "tulu": [
+            "ಕಂಡ"
+        ],
+        "english": "Agricultural Field",
+        "date_added": "2026-12-18",
+        "tags": [
+            "noun"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಗುದ್ದುವುದು",
+        "tulu": [
+            "ಗುದ್ದುಣ"
+        ],
+        "english": "To Pound",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಒಗಿಯುವುದು",
+        "tulu": [
+            "ಸೊಯಿಪುಣ"
+        ],
+        "english": "To Wash",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ತೊಳೆಯುವುದು",
+        "tulu": [
+            "ದೆಕ್ಕುಣ"
+        ],
+        "english": "To Scrub / Clean",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
     }
 ]
