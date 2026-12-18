@@ -2407,5 +2407,32 @@
             "adjective"
         ],
         "example": "ಒಂಜಿ ವಾರತ್‌ಲ ಜಾಸ್ತಿ ಬರ್ಪುಣು"
+    },
+    {
+        "kannada": "ಕುಚ್ಚಲಕ್ಕಿ",
+        "tulu": [
+            "ಉರ್ಪೆಲ್"
+        ],
+        "english": "Red Rice (Parboiled)",
+        "date_added": "2026-12-18",
+        "tags": [
+            "noun",
+            "food"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಬೆಳ್ತಿಗೆ ಅಕ್ಕಿ",
+        "tulu": [
+            "ಬೊಳಂತ್ಯೆ"
+        ],
+        "english": "White Rice",
+        "date_added": "2026-12-18",
+        "tags": [
+            "noun",
+            "food",
+            "doubt"
+        ],
+        "example": ""
     }
 ]
