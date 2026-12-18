@@ -992,12 +992,14 @@
         "tulu": [
             "ಅಪಳ್",
             "ಅಪಗ",
-            "ಎಕ್ಕಡೆ"
+            "ಎಕ್ಕಡೆ",
+            "ಅತನಗ"
         ],
         "english": "That Time",
         "date_added": "2026-11-06",
         "tags": [
-            "time"
+            "time",
+            "doubt"
         ],
         "example": ""
     },
@@ -2068,11 +2070,10 @@
         "tulu": [
             "ಐನ್"
         ],
-        "english": "That (Accusative)",
+        "english": "That (Accusative, Singular)",
         "date_added": "2026-12-16",
         "tags": [
-            "noun",
-            "doubt"
+            "noun"
         ],
         "example": "ಐನ್ ಇಂಕ್‌ಳೆ ಇಜಿಯೊಣ್ಳೆ"
     },
@@ -2088,5 +2089,138 @@
             "doubt_spell"
         ],
         "example": "ಅವು ಎನ್ನಡ ಉಂಡು"
+    },
+    {
+        "kannada": "ಮಾಡುವತನಕ",
+        "tulu": [
+            "ಅಂತ್‌ನೆಟಗ"
+        ],
+        "english": "Till It Is Done",
+        "date_added": "2026-12-18",
+        "tags": [
+            "adverb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಹೆಳ್‌ಲಿಕ್ಕಾದ್ರು",
+        "tulu": [
+            "ಪಣ್‌ಡ್ರಾಂಡಲ"
+        ],
+        "english": "Atleast To Say",
+        "date_added": "2026-12-18",
+        "tags": [
+            "adverb"
+        ],
+        "example": "Meeting ಡ್ ಪಣ್‌ಡ್ರಾಂಡಲ ಬೋಡತ್ತ"
+    },
+    {
+        "kannada": "ಮುಗಿಸಿದ್ವಿ",
+        "tulu": [
+            "ಮುಗಿತ"
+        ],
+        "english": "We Finished",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಒಬ್ಬರಿಗೊಬ್ಬರು",
+        "tulu": [
+            "ಒರಿಯಗೊರಿ"
+        ],
+        "english": "For Each Other",
+        "date_added": "2026-12-18",
+        "tags": [
+            "pronoun"
+        ],
+        "example": "ಒರಿಯಗೊರಿ ಸರಿ ಉಳ್ಳೆರ್"
+    },
+    {
+        "kannada": "ಹೇಳಿಕೊಟ್ಟಿದ್ದಕ್ಕೆ",
+        "tulu": [
+            "ಕಲ್ಪೊನೆಗ್"
+        ],
+        "english": "For Having Taught",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": "ಕಲ್ಪೊನೆಗ್, ಎಂಕ್ ಎಂಚಿನ ಕೊಳ್ಪೆರ್?"
+    },
+    {
+        "kannada": "ಕುಡಿದಿರ",
+        "tulu": [
+            "ಪರ್‌ತರ"
+        ],
+        "english": "Did You Drink?",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಅಡಗುವುದು",
+        "tulu": [
+            "ಅಡೆಂಗುಣ"
+        ],
+        "english": "To Hide",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಅಲಾಡ್ಸಿ",
+        "tulu": [
+            "ಅಲ್ಲಾಡೋತ್"
+        ],
+        "english": "After Shaking",
+        "date_added": "2026-12-18",
+        "tags": [
+            "adverb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಅದನ್ನು",
+        "tulu": [
+            "ಅವೆನ್"
+        ],
+        "english": "That (Accusative, Plural)",
+        "date_added": "2026-12-18",
+        "tags": [
+            "noun"
+        ],
+        "example": "ಪುಸ್ತಕ ಅವ್ಳು ಉಂಡು, ಅವೆನ್ ಗೆತೊನ್ತ್ ಬಲ"
+    },
+    {
+        "kannada": "ಒಣಗಿಸುತ್ತಾರೆ",
+        "tulu": [
+            "ಉಣ್‌ಗೋಪೆರ್"
+        ],
+        "english": "They Will Dry",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಇರುವಾಗ",
+        "tulu": [
+            "ಇತ್ತ್‌ನಗ"
+        ],
+        "english": "When There",
+        "date_added": "2026-12-18",
+        "tags": [
+            "adverb",
+            "doubt_spell"
+        ],
+        "example": "ಎನ್ ಇತ್ತ್‌ನಗನೇ ಆಕ್ಳು ಬತ್ತೆರ್"
     }
 ]
