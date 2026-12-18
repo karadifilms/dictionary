@@ -1884,11 +1884,12 @@
         "example": ""
     },
     {
-        "kannada": "ಹೆದರಬೇಡ",
+        "kannada": "ಹೆದರಬೇಡಿ",
         "tulu": [
-            "ಪೋಡಿಪೊತ್ರಿ"
+            "ಪೋಡಿಪೊತ್ರಿ",
+            "ಪೋಡಿತೊನಡೆ"
         ],
-        "english": "Don't Be Scared",
+        "english": "Don't Be Scared (Respectful)",
         "date_added": "2026-12-11",
         "tags": [
             "verb"
@@ -2222,5 +2223,80 @@
             "doubt_spell"
         ],
         "example": "ಎನ್ ಇತ್ತ್‌ನಗನೇ ಆಕ್ಳು ಬತ್ತೆರ್"
+    },
+    {
+        "kannada": "ತರಿಸಿದ್ದೆ",
+        "tulu": [
+            "ತರ್ಪುಡ್‌ತಿತ್ತೆ"
+        ],
+        "english": "I Had Got (It) Sent",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ತರಿಸಿಕೊಂಡಿದ್ದೆ",
+        "tulu": [
+            "ತರ್ಪುಡೊತಿತ್ತೆ"
+        ],
+        "english": "I Had Got (It) Sent To Me",
+        "date_added": "2026-12-18",
+        "tags": [
+            "verb",
+            "doubt"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಹಿಂದಿನದಿನ",
+        "tulu": [
+            "ದುಂಬ್‌ನಾನಿ"
+        ],
+        "english": "Previous Day",
+        "date_added": "2026-12-18",
+        "tags": [
+            "time"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಮುಂದಿನದಿನ",
+        "tulu": [
+            "ಮನತಾನಿ"
+        ],
+        "english": "Next Day",
+        "date_added": "2026-12-18",
+        "tags": [
+            "time"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಹತ್ತ್ರ",
+        "tulu": [
+            "ಮುಟ್ಟ"
+        ],
+        "english": "Near",
+        "date_added": "2026-12-18",
+        "tags": [
+            "place",
+            "doubt"
+        ],
+        "example": "ಮುಟ್ಟ ಕುಳ್ಳ್‌ಲ ಮರಾಯ"
+    },
+    {
+        "kannada": "ತನಕ",
+        "tulu": [
+            "ಮುಟ"
+        ],
+        "english": "Upto / Untill",
+        "date_added": "2026-12-18",
+        "tags": [
+            "place",
+            "doubt"
+        ],
+        "example": "ಇನಿ ಮುಟ ಬತ್ತ್‌ತ್ರಿ"
     }
 ]
