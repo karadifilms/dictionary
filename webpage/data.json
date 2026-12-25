@@ -2434,5 +2434,53 @@
             "doubt"
         ],
         "example": ""
+    },
+    {
+        "kannada": "ಬಿಳಿ",
+        "tulu": [
+            "ಬೊಳ್ದು"
+        ],
+        "english": "White",
+        "date_added": "2026-12-25",
+        "tags": [
+            "color"
+        ],
+        "example": "ಎಂಕ್ ಬೊಳ್ದು ಶರ್ಟ್ ಇಷ್ಟ"
+    },
+    {
+        "kannada": "ಹೋದ್ವಿ",
+        "tulu": [
+            "ಪೊಯೊ"
+        ],
+        "english": "We Went",
+        "date_added": "2026-12-25",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಹೋಗಿದ್ದ್ವಿ",
+        "tulu": [
+            "ಪೊತೊ"
+        ],
+        "english": "We Had Gone",
+        "date_added": "2026-12-25",
+        "tags": [
+            "verb"
+        ],
+        "example": ""
+    },
+    {
+        "kannada": "ಕಳ್ಸಿದ್ವಿ",
+        "tulu": [
+            "ಕಡಪುಡ್ಯೊ"
+        ],
+        "english": "We Sent Them",
+        "date_added": "2026-12-25",
+        "tags": [
+            "verb"
+        ],
+        "example": "ಎಂಕ್ಳು ಆಕ್ಳೆನ್ ಕಡಪುಡ್ಯೊ"
     }
 ]
